@@ -1175,7 +1175,7 @@ Otto Wels's appointment as chancellor is approved by our potential allies.
 title: Otto Braun for Chancellor
 view-if: not historical_mode or not spd_prussia
 subtitle: [? if spd_prussia: Braun is currently the Minister-President of Prussia, and is one of our most popular leaders. However, other parties may have qualms about concentrating too much power in one man. ?] [? if not spd_prussia: While currently not the Minister-President of Prussia, Braun remains one of our most popular leaders. ?]
-go-to: braun_2 if spd_prussia; braun_4 if not spd_prussia;
+go-to: braun_2 if spd_prussia; braun_4 if not spd_prussia
 
 @braun_2
 
@@ -1195,6 +1195,7 @@ We have promised to let the Center have more influence in the government in resp
 
 @braun_4
 on-arrival: spd_in_government = 1; chancellor = "Braun"; chancellor_party = "SPD"; in_grand_coalition = 1 if in_weimar_coalition == 0
+go-to: ministries
 
 Braun's appointment as chancellor is approved by our potential allies.
 
