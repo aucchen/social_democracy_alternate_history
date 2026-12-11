@@ -211,6 +211,8 @@ Q.capital_strike_progress = 0;
 Q.starting_budget = 4;
 Q.budget = 4;
 
+// TODO: local government budget allocations...
+
 // Proportion of different social groups
 // source: https://surface.syr.edu/cgi/viewcontent.cgi?filename=3&article=1016&context=books&type=additional page 45, table 3.4 - using 1925 figures
 Q.workers = 48; // industry and trade
@@ -400,6 +402,9 @@ Q.old_other_r = 9;
 // sapd isn't formed yet, but it may be formed
 Q.sapd_r = 0;
 Q.old_sapd_r = 0;
+
+Q.srpd_r = 0;
+Q.old_srpd_r = 0;
 
 // for changing the DDP's name to the DStP
 Q.ddp_name = "DDP";
