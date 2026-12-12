@@ -402,8 +402,16 @@ Q.economic_minister = 'Curtius';
 Q.economic_minister_party = 'renew';
 Q.finance_minister = 'Köhler';
 Q.finance_minister_party = 'epp';
-Q.agriculture_minister = 'Schiele';
-Q.agriculture_minister_party = 'esn';
+Q.sustainability_minister = 'Schiele';
+Q.sustainability_minister_party = 'esn';
+Q.technology_minister = 'EPP_Placeholder_Guy';
+Q.technology_minister_party = 'epp';
+Q.welfare_minister = 'ESN_Placeholder_Guy';
+Q.welfare_minister_party = 'esn';
+Q.infrastructure_minister = 'EPP_Placeholder_Guy';
+Q.infrastructure_minister_party = 'epp';
+Q.culture_minister = 'ESN_Placeholder_Guy';
+Q.culture_minister_party = 'esn';
 
 // Events: what has occurred?
 Q.panzerkreuzer_seen = 0;
