@@ -201,7 +201,7 @@ if (Q.sapd_formed && Q.sapd_r) {
 }
 data = data.concat([
     {
-        "id": "spd",
+        "id": "S&D",
         "legend": "S&D",
         "name": "S&D",
         "seats": Math.round(Q.spd_r*10),
@@ -300,7 +300,7 @@ There are some potential coalition arrangements.
 
 @coalition_menu
 
-- @spd_majority
+- @s&d_majority
 - @weimar_coalition
 - @grand_coalition
 - @new_grand_coalition
@@ -313,6 +313,75 @@ There are some potential coalition arrangements.
 - @right_coalition
 
 # TODO: black-brown coalition
+
+@s&d_majority
+title: S&D majority alone
+subtitle: S&D: [+ spd_r +]%
+view-if: spd_r >= 50
+on-arrival: chancellor = "Empty"; chancellor_party = "S&D"; spd_in_government = 1; in_s&d_majority = 1; pro_republic += 5; foreign_minister_party = "S&D"; foreign_minister = "Breitscheid"; interior_minister_party = "S&D"; interior_minister = "Severing"; justice_minister_party = "S&D"; justice_minister = "Radbruch"; labor_minister_party = "S&D"; labor_minister = "Wissell"; reichswehr_minister_party = "S&D"; reichswehr_minister = "Leber"; economic_minister_party = "S&D"; economic_minister = "Schmidt"; finance_minister_party = "S&D"; finance_minister = "Hilferding"; agriculture_minister_party = "S&D"; agriculture_minister = "Baade"; army_loyalty -= 0.05; 
+achievement: majority_party
+
+Finally, the S&D can govern alone! The long and ardurous road has finally been trekked. We do not need to worry about coalition government; anything is possible. Our grassroots are estatic!
+
+Who should be chancellor?
+
+- @braun_majority_chancellor: Otto Braun for Chancellor.
+- @breitscheid_majority_chancellor: Rudolf Breitscheid for Chancellor.
+- @muller_majority_chancellor: Hermann Müller for Chancellor.
+- @wels_majority_chancellor: Otto Wels for Chancellor.
+
+@braun_majority_chancellor
+view-if: not historical_mode or not spd_prussia
+on-arrival: chancellor = "Braun"
+
+[? if president == "Braun": Our experts have checked the constitution, and have discovered that there is no specific prohibition against the Chancellor also being the President (the President may not be a member of the Reichstag; there is no law saying that the Chancellor must be a member of the Reichstag). Thus, we have Chancellor-President Otto Braun. ?]
+[? if president != "Braun": Otto Braun has become chancellor of the S&D majority. ?]
+
+@breitscheid_majority_chancellor
+on-arrival: chancellor = "Breitscheid"
+
+Rudolf Breitscheid has become chancellor of the S&D majority.
+
+@muller_majority_chancellor
+view-if: muller_dead = 0
+on-arrival: chancellor = "Müller"
+
+Hermann Müller has become chancellor of the S&D majority.
+
+@wels_majority_chancellor
+view-if: muller_dead = 1
+on-arrival: chancellor = "Wels"
+
+Otto Wels has become chancellor of the S&D majority.
+
+# TODO: Otto Wels should be able to be chancellor of a Grand Coalition, Weimar Coalition, or S&D majority after Müller dies.
+
+@weimar_coalition
+title: We can form a Weimar Coalition.
+subtitle: S&D + Z + Greens [? if sapd_formed and kpd_relation >= 30 : + SAPD toleration ?] ([+ weimar_coalition +]%)
+view-if: weimar_coalition >= 50
+on-arrival: leverage += 5; leverage += 5 if z_party_leader == "Joos"; in_weimar_coalition = 1; spd_in_government = 1; in_popular_front = 0; in_left_front = 0; foreign_minister_party = "Z"; interior_minister_party = "Z"; justice_minister_party = ddp_name; labor_minister_party = "Z"; reichswehr_minister_party = "I"; economic_minister_party = ddp_name; finance_minister_party = "Z"; agriculture_minister_party = "Z"; foreign_minister = "Wirth"; interior_minister = "Wirth"; justice_minister = "Koch-Weser"; labor_minister = "Stegerwald"; reichswehr_minister = "Groener"; economic_minister = "Dietrich"; finance_minister = "Köhler"; agriculture_minister = "Hermes";
+achievement: weimar_coalition
+
+We have enough votes to form a "Weimar Coalition" government consisting of the S&D, EPP and Greens! Hopefully the EPP will not be too harsh on our policies.
+
+Who should be the chancellor?
+
+- @muller
+- @braun
+- @breitscheid_coalition_chancellor
+- @wels
+- @z_chancellor
+- @z_chancellor_wirth
+
+@breitscheid_coalition_chancellor
+title: Rudolf Breitscheid for Chancellor
+subtitle: Breitscheid is viewed as friendlier towards the left of the SPD.
+view-if: year >= 1930
+on-arrival: chancellor = "Breitscheid"; chancellor_party = "S&D";
+go-to: ministries
+
+Rudolf Breitscheid has been appointed chancellor.
 
 
 @popular_front_coalition
@@ -361,14 +430,14 @@ go-to: popular_front_success
 
 @great_popular_front
 view-if: z_party_leader == "Joos" and kpd_party_leader == "Conciliators"
-on-arrival: spd_in_government = 1; in_popular_front = 1; chancellor = "Breitscheid"; chancellor_party = "SPD"; kpd_relation += 10; coup_progress += 2; in_left_front = 0; in_weimar_coalition = 0; in__coalition = 0; coalition_dissent = 0;
+on-arrival: spd_in_government = 1; in_popular_front = 1; chancellor = "Breitscheid"; chancellor_party = "S&D"; kpd_relation += 10; coup_progress += 2; in_left_front = 0; in_weimar_coalition = 0; in__coalition = 0; coalition_dissent = 0;
 achievement: grosse_volksfront
 go-to: popular_front_civil_war if coup_progress >= 10; popular_front_no_civil_war if coup_progress < 10
 
 Somehow, the coalition is successfully formed! The conciliatory leadership of the Center Party and KPD helped make the negotiations possible. We still need a chancellor; the only acceptable choice among the parties was Rudolf Breitscheid of the SPD, acceptable to the Center and KPD [? if president == "Hindenburg" : as well as President Hindenburg, albeit extremely reluctantly ?].
 
 @popular_front_success
-on-arrival: spd_in_government = 1; in_popular_front = 1; chancellor = "Breitscheid"; chancellor_party = "SPD"; kpd_relation += 10; coup_progress += 2; in_left_front = 0; in_weimar_coalition = 0; in_grand_coalition = 0; coalition_dissent = 0;
+on-arrival: spd_in_government = 1; in_popular_front = 1; chancellor = "Breitscheid"; chancellor_party = "S&D"; kpd_relation += 10; coup_progress += 2; in_left_front = 0; in_weimar_coalition = 0; in_grand_coalition = 0; coalition_dissent = 0;
 go-to: popular_front_civil_war if coup_progress >= 10; popular_front_no_civil_war if coup_progress < 10
 achievement: volksfront
 
@@ -493,7 +562,7 @@ go-to: left_coalition_success
 
 
 @left_coalition_success
-on-arrival: spd_in_government = 1; in_left_front = 1; chancellor = "Breitscheid"; chancellor_party = "SPD"; coup_progress += 3; capital_strike_progress += 2; in_popular_front = 0; in_grand_coalition = 0; in_weimar_coalition = 0; kpd_relation += 10
+on-arrival: spd_in_government = 1; in_left_front = 1; chancellor = "Breitscheid"; chancellor_party = "S&D"; coup_progress += 3; capital_strike_progress += 2; in_popular_front = 0; in_grand_coalition = 0; in_weimar_coalition = 0; kpd_relation += 10
 go-to: left_coalition_civil_war if coup_progress >= 10; left_coalition_no_civil_war if coup_progress < 10
 achievement: einheitsfront
 
@@ -502,7 +571,7 @@ Somehow, surprisingly, the left coalition is successfully formed, without appoin
 # just raise the coup limit, don't immediately go to civil war
 
 @left_coalition_no_civil_war
-on-arrival: kpd_goals_seen = 0; foreign_minister_party = "SPD"; interior_minister_party = "SPD"; justice_minister_party = "SPD"; labor_minister_party = "SPD"; reichswehr_minister_party = "SPD"; economic_minister_party = "SPD"; finance_minister_party = "SPD"; agriculture_minister_party = "SPD"; reichswehr_loyalty -= 0.05
+on-arrival: kpd_goals_seen = 0; foreign_minister_party = "S&D"; interior_minister_party = "S&D"; justice_minister_party = "S&D"; labor_minister_party = "S&D"; reichswehr_minister_party = "S&D"; economic_minister_party = "S&D"; finance_minister_party = "S&D"; agriculture_minister_party = "S&D"; reichswehr_loyalty -= 0.05
 
 In response to the KPD's entrance into the government, the right-wing takes a "wait-and-see" approach for now. They expect that our government will be unstable and incompetent, and will collapse of its own accord, discrediting the left and eventually enabling the destruction of the Weimar Republic. Our task is to prove them wrong.
 
@@ -521,12 +590,12 @@ In response to the KPD's entrance into the government, the right-wing immediatel
 
 @right_coalition
 title: Refuse to form a government, so that a right-wing coalition may be formed.
-subtitle: Z + BVP + DVP + DNVP + Others ([+ right_coalition +]%)
+subtitle: EPP + Renew + ESN + Others ([+ right_coalition +]%)
 unavailable-subtitle: The DNVP is not interested in a coalition with the Center.
 view-if: right_coalition >= 50
 choose-if: year < 1929
 
-There are enough votes for a right-wing coalition of the Center (+ BVP), DVP, DNVP, and minor conservative parties. [? if largest_party == "SPD": However, this will be seen as abdicating responsibility for government, as we are the largest party. ?]
+There are enough votes for a right-wing coalition of the Center (+ BVP), DVP, DNVP, and minor conservative parties. [? if largest_party == "S&D": However, this will be seen as abdicating responsibility for government, as we are the largest party. ?]
 
 - @right_coalition_sure: Yes, we will abdicate our responsibility for government formation, and let a right-wing coalition take power.
 - @grand_coalition: Actually, we wish to form a grand coalition after all.
@@ -556,7 +625,7 @@ Even though the DNVP is very reluctant to participate in such a coalition, they 
 title: There is no clear governing majority.
 view-if: weimar_coalition < 50 and (grand_coalition < 50 or grand_coalition_failed == 1) and president = "Hindenburg" and far_right_coalition < 50
 on-arrival: no_majority_elections += 1
-go-to: no_majority_bruning if chancellor = "Brüning" or chancellor = "Wirth"; no_majority_papen if chancellor = "Papen" and no_majority_papen_elections == 0; no_majority_papen_2 if chancellor == "Papen" and no_majority_papen_elections > 0; no_majority_schleicher if chancellor = "Schleicher"; no_majority_spd if chancellor_party = "SPD" or chancellor == "Marx"
+go-to: no_majority_bruning if chancellor = "Brüning" or chancellor = "Wirth"; no_majority_papen if chancellor = "Papen" and no_majority_papen_elections == 0; no_majority_papen_2 if chancellor == "Papen" and no_majority_papen_elections > 0; no_majority_schleicher if chancellor = "Schleicher"; no_majority_spd if chancellor_party = "S&D" or chancellor == "Marx"
 
 # TODO: if there is an anti-democratic coalition majority, you should appoint Papen.
 
@@ -636,7 +705,7 @@ Who should be chancellor?
 @braun_chancellor_new
 subtitle: This will reduce our leverage in the ministries.
 view-if: not historical_mode or not spd_prussia
-on-arrival: leverage -= 10; chancellor = "Braun"; chancellor_party = "SPD"
+on-arrival: leverage -= 10; chancellor = "Braun"; chancellor_party = "S&D"
 go-to: ministries
 
 We have assembled a new coalition under Otto Braun.
@@ -715,48 +784,6 @@ There is no path to a majority government for now. The scheming around President
 
 # if NSDAP is largest party and Hindenburg is president, then Hindenburg appoints Hitler chancellor.
 
-@spd_majority
-title: SPD majority alone
-subtitle: SPD: [+ spd_r +]%
-view-if: spd_r >= 50
-on-arrival: chancellor = "Empty"; chancellor_party = "SPD"; spd_in_government = 1; in_spd_majority = 1; pro_republic += 5; foreign_minister_party = "SPD"; foreign_minister = "Breitscheid"; interior_minister_party = "SPD"; interior_minister = "Severing"; justice_minister_party = "SPD"; justice_minister = "Radbruch"; labor_minister_party = "SPD"; labor_minister = "Wissell"; reichswehr_minister_party = "SPD"; reichswehr_minister = "Leber"; economic_minister_party = "SPD"; economic_minister = "Schmidt"; finance_minister_party = "SPD"; finance_minister = "Hilferding"; agriculture_minister_party = "SPD"; agriculture_minister = "Baade"; reichswehr_loyalty -= 0.05; 
-achievement: majority_party
-
-Finally, the SPD can govern alone! Our long campaign of electioneering has paid off. We do not need to worry about coalition government; anything is possible. 
-
-Who should be chancellor?
-
-- @braun_majority_chancellor: Otto Braun for Chancellor.
-- @breitscheid_majority_chancellor: Rudolf Breitscheid for Chancellor.
-- @muller_majority_chancellor: Hermann Müller for Chancellor.
-- @wels_majority_chancellor: Otto Wels for Chancellor.
-
-@braun_majority_chancellor
-view-if: not historical_mode or not spd_prussia
-on-arrival: chancellor = "Braun"
-
-[? if president == "Braun": Our experts have checked the constitution, and have discovered that there is no specific prohibition against the Chancellor also being the President (the President may not be a member of the Reichstag; there is no law saying that the Chancellor must be a member of the Reichstag). Thus, we have Chancellor-President Otto Braun. ?]
-[? if president != "Braun": Otto Braun has become chancellor of the SPD majority. ?]
-
-@breitscheid_majority_chancellor
-on-arrival: chancellor = "Breitscheid"
-
-Rudolf Breitscheid has become chancellor of the SPD majority.
-
-@muller_majority_chancellor
-view-if: muller_dead = 0
-on-arrival: chancellor = "Müller"
-
-Hermann Müller has become chancellor of the SPD majority.
-
-@wels_majority_chancellor
-view-if: muller_dead = 1
-on-arrival: chancellor = "Wels"
-
-Otto Wels has become chancellor of the SPD majority.
-
-# TODO: Otto Wels should be able to be chancellor of a Grand Coalition, Weimar Coalition, or SPD majority after Müller dies.
-
 
 @brauns_dilemma
 title: There is no clear governing majority.
@@ -789,7 +816,7 @@ Yes, an emergency minority government, with the support of the SPD. Who should l
 @braun_emergency_chancellor
 subtitle: This is unprecedented.
 view-if: not historical_mode or not spd_prussia
-on-arrival: chancellor = "Braun"; chancellor_party = "SPD"; spd_in_government = 1; pro_republic -= 5; foreign_minister_party = "SPD"; interior_minister_party = "SPD"; justice_minister_party = "SPD"; labor_minister_party = "SPD"; reichswehr_minister_party = "SPD"; economic_minister_party = "SPD"; finance_minister_party = "SPD"; agriculture_minister_party = "SPD"; reichswehr_loyalty -= 0.1; 
+on-arrival: chancellor = "Braun"; chancellor_party = "S&D"; spd_in_government = 1; pro_republic -= 5; foreign_minister_party = "S&D"; interior_minister_party = "S&D"; justice_minister_party = "S&D"; labor_minister_party = "S&D"; reichswehr_minister_party = "S&D"; economic_minister_party = "S&D"; finance_minister_party = "S&D"; agriculture_minister_party = "S&D"; reichswehr_loyalty -= 0.1; 
 
 Our experts have checked the constitution, and have discovered that there is no specific prohibition against the Chancellor also being the President (the President may not be a member of the Reichstag; there is no law saying that the Chancellor *must* be a member of the Reichstag).
 
@@ -800,7 +827,7 @@ Thus, we have Chancellor-President Otto Braun. He claims that he will resign as 
 
 @breitscheid_emergency_chancellor
 subtitle: The Communists are warming to him...
-on-arrival: chancellor = "Breitscheid"; chancellor_party = "SPD"; spd_in_government = 1; kpd_relation += 5; foreign_minister_party = "SPD"; interior_minister_party = "SPD"; justice_minister_party = "SPD"; labor_minister_party = "SPD"; reichswehr_minister_party = "SPD"; economic_minister_party = "SPD"; finance_minister_party = "SPD"; agriculture_minister_party = "SPD"; reichswehr_loyalty -= 0.1;
+on-arrival: chancellor = "Breitscheid"; chancellor_party = "S&D"; spd_in_government = 1; kpd_relation += 5; foreign_minister_party = "S&D"; interior_minister_party = "S&D"; justice_minister_party = "S&D"; labor_minister_party = "S&D"; reichswehr_minister_party = "S&D"; economic_minister_party = "S&D"; finance_minister_party = "S&D"; agriculture_minister_party = "S&D"; reichswehr_loyalty -= 0.1;
 
 We have appointed Rudolf Breitscheid as emergency chancellor. The Communists consider him less objectionable than the alternatives, although it is unclear whether they will tolerate this government.
 
@@ -809,7 +836,7 @@ We have appointed Rudolf Breitscheid as emergency chancellor. The Communists con
 
 
 @bruning_emergency_chancellor
-on-arrival: chancellor = "Brüning"; chancellor_party = "Z"; spd_in_government = 1; z_relation += 10; foreign_minister_party = "SPD"; interior_minister_party = "SPD"; justice_minister_party = "SPD"; labor_minister_party = "SPD"; reichswehr_minister_party = "SPD"; economic_minister_party = "SPD"; finance_minister_party = "SPD"; agriculture_minister_party = "SPD" 
+on-arrival: chancellor = "Brüning"; chancellor_party = "Z"; spd_in_government = 1; z_relation += 10; foreign_minister_party = "S&D"; interior_minister_party = "S&D"; justice_minister_party = "S&D"; labor_minister_party = "S&D"; reichswehr_minister_party = "S&D"; economic_minister_party = "S&D"; finance_minister_party = "S&D"; agriculture_minister_party = "S&D" 
 
 The Center Party is pleased, and somewhat surprised, that we have appointed [+ chancellor +] as chancellor.
 
@@ -818,7 +845,7 @@ The Center Party is pleased, and somewhat surprised, that we have appointed [+ c
 
 @wirth_emergency_chancellor
 view-if: z_party_leader == "Joos"
-on-arrival: chancellor = "Wirth"; chancellor_party = "Z"; spd_in_government = 1; z_relation += 10; foreign_minister_party = "SPD"; interior_minister_party = "SPD"; justice_minister_party = "SPD"; labor_minister_party = "SPD"; reichswehr_minister_party = "SPD"; economic_minister_party = "SPD"; finance_minister_party = "SPD"; agriculture_minister_party = "SPD" 
+on-arrival: chancellor = "Wirth"; chancellor_party = "Z"; spd_in_government = 1; z_relation += 10; foreign_minister_party = "S&D"; interior_minister_party = "S&D"; justice_minister_party = "S&D"; labor_minister_party = "S&D"; reichswehr_minister_party = "S&D"; economic_minister_party = "S&D"; finance_minister_party = "S&D"; agriculture_minister_party = "S&D" 
 
 The Center Party is pleased that we have appointed [+ chancellor +] as chancellor.
 
@@ -904,40 +931,12 @@ achievement: minderheitsregierung
 We have won the vote of no confidence, and are currently ruling under an SPD minority government. Now our task is to fix the country.
 
 
-@weimar_coalition
-title: We can form a Weimar Coalition.
-subtitle: SPD + Z + [+ ddp_name +] [? if sapd_formed and kpd_relation >= 30 : + SAPD toleration ?] ([+ weimar_coalition +]%)
-view-if: weimar_coalition >= 50
-on-arrival: leverage += 5; leverage += 5 if z_party_leader == "Joos"; in_weimar_coalition = 1; spd_in_government = 1; in_popular_front = 0; in_left_front = 0; foreign_minister_party = "Z"; interior_minister_party = "Z"; justice_minister_party = ddp_name; labor_minister_party = "Z"; reichswehr_minister_party = "I"; economic_minister_party = ddp_name; finance_minister_party = "Z"; agriculture_minister_party = "Z"; foreign_minister = "Wirth"; interior_minister = "Wirth"; justice_minister = "Koch-Weser"; labor_minister = "Stegerwald"; reichswehr_minister = "Groener"; economic_minister = "Dietrich"; finance_minister = "Köhler"; agriculture_minister = "Hermes";
-achievement: weimar_coalition
-
-We have enough votes to form a "Weimar Coalition" government consisting of the SPD, Center (Z) and Democratic ([+ ddp_name +]) parties! This has been our preferred governing coalition since 1919.
-
-Who should be the chancellor?
-
-- @muller
-- @braun
-- @breitscheid_coalition_chancellor
-- @wels
-- @z_chancellor
-- @z_chancellor_wirth
-
-@breitscheid_coalition_chancellor
-title: Rudolf Breitscheid for Chancellor
-subtitle: Breitscheid is viewed as friendlier towards the left of the SPD.
-view-if: year >= 1930
-on-arrival: chancellor = "Breitscheid"; chancellor_party = "SPD";
-go-to: ministries
-
-Rudolf Breitscheid has been appointed chancellor.
-
-
 @grand_coalition
 title: We can form a Grand Coalition.
 view-if: grand_coalition >= 50 and grand_coalition_failed == 0
 subtitle: S&D + EPP + Greens + Renew ([+ grand_coalition +]%)
 on-arrival: in_grand_coalition = 1; in_popular_front = 0; in_left_front = 0
-go-to: grand_coalition_spd_lead if (n_elections <= 1 and largest_party == "SPD") or (largest_party == "SPD" and spd_r >= 30) or president = "Braun"; grand_coalition_z_lead if president != "Braun" and ((n_elections > 1 and spd_r < 30) or (n_elections <= 1 and largest_party != "SPD"))
+go-to: grand_coalition_spd_lead if (n_elections <= 1 and largest_party == "S&D") or (largest_party == "S&D" and spd_r >= 30) or president = "Braun"; grand_coalition_z_lead if president != "Braun" and ((n_elections > 1 and spd_r < 30) or (n_elections <= 1 and largest_party != "S&D"))
 
 # TODO: if there are enough votes to form a grand coalition, who leads? Does the S&D lead or does the EPP lead? In reality this depended on Hindenburg's will, basically, which in turn depended on what his camarilla supported.
 # In the first election, SPD always leads. In subsequent elections, if spd_r >= 29 then SPD leads, otherwise Z leads?
@@ -1121,7 +1120,7 @@ Who should be the chancellor?
 title: Hermann Müller for Chancellor
 view-if: muller_dead = 0
 subtitle: Müller is popular within the party, and is the preferred candidate of the Center and other parties.
-on-arrival: spd_in_government = 1; chancellor = "Müller"; chancellor_party = "SPD"; in_grand_coalition = 1 if in_weimar_coalition == 0
+on-arrival: spd_in_government = 1; chancellor = "Müller"; chancellor_party = "S&D"; in_grand_coalition = 1 if in_weimar_coalition == 0
 go-to: ministries
 
 Müller's appointment as chancellor is approved by all our potential allies.
@@ -1130,7 +1129,7 @@ Müller's appointment as chancellor is approved by all our potential allies.
 title: Otto Wels for Chancellor
 view-if: muller_dead = 1
 subtitle: Otto Wels is a party leader, but can he also be chancellor?
-on-arrival: spd_in_government = 1; chancellor = "Wels"; chancellor_party = "SPD"; in_grand_coalition = 1 if in_weimar_coalition == 0
+on-arrival: spd_in_government = 1; chancellor = "Wels"; chancellor_party = "S&D"; in_grand_coalition = 1 if in_weimar_coalition == 0
 go-to: ministries
 
 Otto Wels's appointment as chancellor is approved by our potential allies.
@@ -1149,7 +1148,7 @@ The Center party has significant qualms about appointing Braun as chancellor, gi
 @braun_2
 subtitle: Otto Braun will be Chancellor.
 view-if: not historical_mode
-on-arrival: spd_in_government = 1; chancellor = "Braun"; chancellor_party = "SPD"; leverage -= 10; in_grand_coalition = 1 if in_weimar_coalition == 0
+on-arrival: spd_in_government = 1; chancellor = "Braun"; chancellor_party = "S&D"; leverage -= 10; in_grand_coalition = 1 if in_weimar_coalition == 0
 go-to: ministries
 
 We have promised to let the Center have more influence in the government in response to the appointment of Braun as chancellor.
@@ -1172,8 +1171,6 @@ view-if: z_party_leader == "Joos"
 subtitle: Wirth is on the left wing of the Center Party. This may give us a better position in negotiating for other cabinet positions.
 on-arrival: left_dissent += 2; z_relation += 6; ddp_relation += 3; kpd_relation -= 5; in_grand_coalition = 1 if in_weimar_coalition == 0; chancellor = "Wirth"; chancellor_party = "Z"; spd_in_government = 1; leverage += 5
 go-to: ministries
-
-
 
 
 @no_govt
@@ -1222,7 +1219,8 @@ Since the remaining bourgeois and right-wing parties cannot form a tolerable gov
 
 We are seen as responsible for the failure to form a government, and many of our middle-class and even some working-class supporters have deserted the party.
 
-
+# All ministries, based on existing countries. Labor, Interior, Finance, Economic, Justice, Foreign, Sustainability, Defence, Technology, Welfare, Infrastructure, Culture
+# Welfare is Education + Health, Infrastructure is Development + Transportation, Technology is Research + Digital, Sustainability is Agriculture + Ecology. 12 Ministries for 12 Stars.
 @ministries
 
 We can pick from any number of ministries. Controlling a ministry allows us to directly effect policy in that area. [? if in_left_front : Any ministry that we do not take will be given to the KPD. ?] [? if in_left_front and reichswehr_minister_party == "KPD" : If the KPD controls the Reichswehr Ministry, the army will most likely revolt. ?]
@@ -1236,8 +1234,8 @@ subtitle: Taking the Labor Ministry is expected of us.
 unavailable-subtitle: We do not have enough leverage.
 tags: mins_1928
 choose-if: leverage >= 5
-view-if: labor_minister_party != "SPD"
-on-arrival: leverage -= 5; labor_minister_party = "SPD"; labor_minister = "Wissell"
+view-if: labor_minister_party != "S&D"
+on-arrival: leverage -= 5; labor_minister_party = "S&D"; labor_minister = "Wissell"
 go-to: ministries
 
 Rudolf Wissell of the SPD has been appointed labor minister.
@@ -1248,8 +1246,8 @@ subtitle: Taking the Interior Ministry is expected of us. The Interior Ministry 
 unavailable-subtitle: We do not have enough leverage.
 tags: mins_1928
 choose-if: leverage >= 5
-view-if: interior_minister_party != "SPD"
-on-arrival: leverage -= 5; interior_minister_party = "SPD"; interior_minister = "Severing"
+view-if: interior_minister_party != "S&D"
+on-arrival: leverage -= 5; interior_minister_party = "S&D"; interior_minister = "Severing"
 go-to: ministries
 
 Carl Severing of the SPD has been appointed Interior Minister.
@@ -1260,8 +1258,8 @@ subtitle: The Finance Ministry controls the government budget and taxes.
 unavailable-subtitle: We do not have enough leverage.
 tags: mins_1928
 choose-if: leverage >= 10 
-view-if: finance_minister_party != "SPD"
-on-arrival: leverage -= 10; finance_minister_party = "SPD"; finance_minister = "Hilferding"
+view-if: finance_minister_party != "S&D"
+on-arrival: leverage -= 10; finance_minister_party = "S&D"; finance_minister = "Hilferding"
 go-to: ministries
 
 Rudolf Hilferding of the SPD has been appointed Finance Minister.
@@ -1272,8 +1270,8 @@ subtitle: The Economic Ministry controls broader economic policy.
 unavailable-subtitle: We do not have enough leverage.
 tags: mins_1928
 choose-if: leverage >= 10 
-view-if: economic_minister_party != "SPD"
-on-arrival: leverage -= 10; economic_minister_party = "SPD"; economic_minister = "Schmidt"
+view-if: economic_minister_party != "S&D"
+on-arrival: leverage -= 10; economic_minister_party = "S&D"; economic_minister = "Schmidt"
 go-to: ministries
 
 Robert Schmidt of the SPD has been appointed Economic Minister.
@@ -1284,8 +1282,8 @@ subtitle: The Justice Ministry controls the courts.
 unavailable-subtitle: We do not have enough leverage.
 tags: mins_1928
 choose-if: leverage >= 10 
-view-if: justice_minister_party != "SPD"
-on-arrival: leverage -= 10; justice_minister_party = "SPD"; justice_minister = "Radbruch"
+view-if: justice_minister_party != "S&D"
+on-arrival: leverage -= 10; justice_minister_party = "S&D"; justice_minister = "Radbruch"
 go-to: ministries
 
 Gustav Radbruch of the SPD has been appointed Justice Minister.
@@ -1296,38 +1294,77 @@ subtitle: This is usually the domain of Gustav Stresemann of the DVP.
 unavailable-subtitle: We do not have enough leverage.
 tags: mins_1928
 choose-if: leverage >= 10 
-view-if: foreign_minister_party != "SPD"
-on-arrival: leverage -= 10; foreign_minister_party = "SPD"; foreign_minister = "Breitscheid"
+view-if: foreign_minister_party != "S&D"
+on-arrival: leverage -= 10; foreign_minister_party = "S&D"; foreign_minister = "Breitscheid"
 go-to: ministries
 
 Rudolf Breitscheid of the SPD has been appointed Foreign Minister.
 
 
-@agriculture
-title: Agricultural Ministry
+@sustainability
+title: Sustainability Ministry
 subtitle: This is not our usual domain.
 unavailable-subtitle: We do not have enough leverage.
 choose-if: leverage >= 10 
-view-if: agriculture_minister_party != "SPD"
-on-arrival: leverage -= 10; agriculture_minister_party = "SPD"; agriculture_minister = "Baade"
+view-if: sustainability_minister_party != "S&D"
+on-arrival: leverage -= 10; sustainability_minister_party = "S&D"; sustainability_minister = "Baade"
 go-to: ministries
 tags: mins_1928
 
 Fritz Baade of the SPD has been appointed Agriculture Minister.
 
-@reichswehr
-title: Reichswehr Ministry
+
+@army
+title: Defense Ministry
 subtitle: The Ministry responsible for the armed forces is not typically our domain; General Groener and the bourgeois-conservatives will be displeased.
 unavailable-subtitle: We do not have enough leverage.
 tags: mins_1928
 choose-if: leverage >= 15 
-view-if: reichswehr_minister_party != "SPD"
-on-arrival: leverage -= 15; reichswehr_minister_party = "SPD"; reichswehr_minister = "Leber"
+view-if: army_minister_party != "S&D"
+on-arrival: leverage -= 15; army_minister_party = "S&D"; army_minister = "Leber"
 go-to: ministries
 
 Julius Leber of the SPD has been appointed Reichswehr Minister.
 
+@technology
+title: Technology Ministry
+subtitle: The Ministry responsible for technology has been responsible for creating new gadgets in these trying times. 
+unavailable-subtitle: We do not have enough leverage.
+tags: mins_1928
+choose-if: leverage >= 10
+view-if: technology_minister_party != "S&D"
+on-arrival: leverage -= 10; technology_minister_party = "S&D"; technology_minister = "S&D_Tech_Placeholder_Guy"
+go-to: ministries
 
+@welfare
+title: Welfare Ministry
+subtitle: The Ministry responsible for the welfare of our citizens has since been defanged by our opposition. Perhaps we should we empower it once more. 
+unavailable-subtitle: We do not have enough leverage.
+tags: mins_1928
+choose-if: leverage >= 10
+view-if: welfare_minister_party != "S&D"
+on-arrival: leverage -= 10; welfare_minister_party = "S&D"; welfare_minister = "S&D_Welfare_Placeholder_Guy"
+go-to: ministries
+
+@infrastructure
+title: Infrastructure Ministry
+subtitle: The Ministry responsible for the construction of our buildings and streets, and trains. 
+unavailable-subtitle: We do not have enough leverage.
+tags: mins_1928
+choose-if: leverage >= 10
+view-if: infrastructure_minister_party != "S&D"
+on-arrival: leverage -= 10; infrastructure_minister_party = "S&D"; infrastructure_minister = "S&D_Infrastructure_Placeholder_Guy"
+go-to: ministries
+
+@culture
+title: Culture Ministry
+subtitle: The Ministry responsible for keeping our heritages and uniting us despite our vibrant backgrounds. 
+unavailable-subtitle: We do not have enough leverage.
+tags: mins_1928
+choose-if: leverage >= 10
+view-if: welfare_minister_party != "S&D"
+on-arrival: leverage -= 10; culture_minister_party = "S&D"; culture_minister = "S&D_Culture_Placeholder_Guy"
+go-to: ministries
 
 @no_more
 title: No more ministries.
@@ -1338,56 +1375,76 @@ This coalition arrangement is tolerable to all.
 
 @drop_labor
 title: Drop the Labor Ministry.
-view-if: labor_minister_party = "SPD"
+view-if: labor_minister_party = "S&D"
 on-arrival: labor_minister_party = "Z"; labor_minister = "Stegerwald"; leverage += 5;
 tags: drop_mins_1928
 go-to: ministries
 
 @drop_interior
 title: Drop the Interior Ministry.
-view-if: interior_minister_party = "SPD"
+view-if: interior_minister_party = "S&D"
 on-arrival: interior_minister_party = "Z"; interior_minister = "Wirth"; leverage += 5;
 tags: drop_mins_1928
 go-to: ministries
 
 @drop_finance
 title: Drop the Finance Ministry.
-view-if: finance_minister_party = "SPD"
+view-if: finance_minister_party = "S&D"
 on-arrival: finance_minister_party = "DVP"; finance_minister = "Moldenhauer"; leverage += 10; finance_minister_party = "Z" if in_weimar_coalition or in_popular_front; finance_minister = "Köhler" if in_weimar_coalition or in_popular_front
 tags: drop_mins_1928
 go-to: ministries
 
 @drop_economic
 title: Drop the Economic Ministry.
-view-if: economic_minister_party = "SPD"
+view-if: economic_minister_party = "S&D"
 on-arrival: economic_minister_party = "DVP"; economic_minister = "Curtius"; leverage += 10; economic_minister_party = ddp_name if in_weimar_coalition or in_popular_front; economic_minister = "Dietrich" if in_weimar_coalition or in_popular_front;
 tags: drop_mins_1928
 go-to: ministries
 
 @drop_justice
 title: Drop the Justice Ministry.
-view-if: justice_minister_party = "SPD"
+view-if: justice_minister_party = "S&D"
 on-arrival: justice_minister_party = ddp_name; justice_minister = "Koch-Weser"; leverage += 10;
 tags: drop_mins_1928
 go-to: ministries
 
 @drop_foreign
 title: Drop the Foreign Ministry.
-view-if: foreign_minister_party = "SPD"
+view-if: foreign_minister_party = "S&D"
 on-arrival: foreign_minister_party = "DVP"; foreign_minister = "Stresemann"; foreign_minister = "Curtius" if streseman_dead; leverage += 10; foreign_minister_party = "Z" if in_weimar_coalition or in_popular_front; foreign_minister = "Wirth" if in_weimar_coalition or in_popular_front;
 tags: drop_mins_1928
 go-to: ministries
 
 @drop_agriculture
-title: Drop the Agriculture Ministry.
-view-if: agriculture_minister_party = "SPD"
-on-arrival: agriculture_minister_party = ddp_name; agriculture_minister = "Dietrich"; leverage += 10; agriculture_minister_party = "Z" if in_weimar_coalition; agriculture_minister = "Hermes" if in_weimar_coalition
+title: Drop the Sustainability Ministry.
+view-if: sustainability_minister_party = "S&D"
+on-arrival: sustainability_minister_party = ddp_name; sustainability_minister = "Dietrich"; leverage += 10; sustainability_minister_party = "Z" if in_weimar_coalition; agriculture_minister = "Hermes" if in_weimar_coalition
 tags: drop_mins_1928
 go-to: ministries
 
-@drop_reichswehr
-title: Drop the Reichswehr Ministry.
-view-if: reichswehr_minister_party = "SPD"
-on-arrival: reichswehr_minister_party = "I"; reichswehr_minister = "Groener"; leverage += 15;
+@drop_army
+title: Drop the Defense Ministry.
+view-if: army_minister_party = "S&D"
+on-arrival: army_minister_party = "I"; army_minister = "Groener"; leverage += 15;
 tags: drop_mins_1928
 go-to: ministries
+
+@drop_technology
+title: Drop the Technology Ministry
+view-if: technology_minister_party = "S&D"
+on-arrival: technology_minister = 'EPP_Placeholder_Guy'; technology_minister_party = 'epp'; leverage += 10;
+
+@drop_welfare
+title: Drop the Welfare Ministry
+view-if: welfare_minister_party = "S&D"
+on-arrival: welfare_minister = 'ESN_Placeholder_Guy'; welfare_minister_party = 'esn'; leverage += 10;
+
+@drop_infrastructure
+title: Drop the Infrastructure Ministry
+view-if: infrastructure_minister_party = "S&D"
+on-arrival: infrastructure_minister = 'EPP_Placeholder_Guy'; infrastructure_minister_party = 'epp'; leverage += 10;
+
+@drop_culture
+title: Drop the Culture Ministry
+view-if: culture_minister_party = "S&D"
+on-arrival: culture_minister = 'EPP_Placeholder_Guy'; culture_minister_party = 'epp'; leverage += 10;
