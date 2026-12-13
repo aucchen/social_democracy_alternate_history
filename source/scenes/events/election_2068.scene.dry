@@ -318,7 +318,7 @@ There are some potential coalition arrangements.
 title: S&D majority alone
 subtitle: S&D: [+ spd_r +]%
 view-if: spd_r >= 50
-on-arrival: chancellor = "Empty"; chancellor_party = "S&D"; spd_in_government = 1; in_s&d_majority = 1; pro_republic += 5; foreign_minister_party = "S&D"; foreign_minister = "Breitscheid"; interior_minister_party = "S&D"; interior_minister = "Severing"; justice_minister_party = "S&D"; justice_minister = "Radbruch"; labor_minister_party = "S&D"; labor_minister = "Wissell"; reichswehr_minister_party = "S&D"; reichswehr_minister = "Leber"; economic_minister_party = "S&D"; economic_minister = "Schmidt"; finance_minister_party = "S&D"; finance_minister = "Hilferding"; agriculture_minister_party = "S&D"; agriculture_minister = "Baade"; army_loyalty -= 0.05; 
+on-arrival: chancellor = "Empty"; chancellor_party = "S&D"; spd_in_government = 1; in_sd_majority = 1; pro_republic += 5; foreign_minister_party = "S&D"; foreign_minister = "Breitscheid"; interior_minister_party = "S&D"; interior_minister = "Severing"; justice_minister_party = "S&D"; justice_minister = "Radbruch"; labor_minister_party = "S&D"; labor_minister = "Wissell"; reichswehr_minister_party = "S&D"; reichswehr_minister = "Leber"; economic_minister_party = "S&D"; economic_minister = "Schmidt"; finance_minister_party = "S&D"; finance_minister = "Hilferding"; agriculture_minister_party = "S&D"; agriculture_minister = "Baade"; army_loyalty -= 0.05; 
 achievement: majority_party
 
 Finally, the S&D can govern alone! The long and ardurous road has finally been trekked. We do not need to worry about coalition government; anything is possible. Our grassroots are estatic!
