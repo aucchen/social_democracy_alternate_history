@@ -54,7 +54,7 @@ unavailable-subtitle: [? if grand_coalition < 50 : This would not give us a majo
 
 We could try to boot the Left from our governing coalition, and form a new government[? if spd_r <= 50 : with the bourgeois parties ?].
 
-- @election_2068.spd_majority: Form an SPD government, without the Left?
+- @election_2068.sd_majority: Form an S&D government, without the Left?
 - @election_2068.weimar_coalition: Form a Weimar Coalition?
 - @election_2068.grand_coalition: Form a Grand Coalition?
 - @let_it_happen: There is nothing we can do.
