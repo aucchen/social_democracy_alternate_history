@@ -300,7 +300,7 @@ There are some potential coalition arrangements.
 
 @coalition_menu
 
-- @s&d_majority
+- @sd_majority
 - @weimar_coalition
 - @grand_coalition
 - @new_grand_coalition
@@ -314,7 +314,7 @@ There are some potential coalition arrangements.
 
 # TODO: black-brown coalition
 
-@s&d_majority
+@sd_majority
 title: S&D majority alone
 subtitle: S&D: [+ spd_r +]%
 view-if: spd_r >= 50
