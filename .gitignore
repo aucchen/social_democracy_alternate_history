@@ -1,0 +1,5 @@
+﻿node_modules/
+.build_zh/
+__pycache__/
+*.pyc
+dist/

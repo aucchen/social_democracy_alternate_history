@@ -12,6 +12,7 @@
     <script src="d3-parliament.js"></script>
     <script src="d3-linegraph.js"></script>
     <script src="core.js"></script>
+    <script src="i18n_zh.js"></script> <!-- i18n-zh -->
     <script src="game.js"></script>
   </head>
   <body>
@@ -47,17 +48,14 @@
             <table>
                 <tr>
                     <td id="language_text">Language (will restart game):</td>
-                    <td>
-                        <label id="english_label" for="english">English</label>
-                    </td>
-                    <td>
-                        <input type="radio" id="english" name="language" value="1" onclick="window.loadEnglish();">
-                    </td>
-                    <td>
-                        <label id="german_label" for="german">Deutsch</label>
-                    </td>
-                    <td>
-                        <input type="radio" id="german" name="language" value="0" onclick="window.loadGerman();">
+                    <td colspan="4">
+                        <!-- i18n-zh:begin -->
+                        <div class="lang-choices">
+                            <label class="lang-choice" id="english_label" for="english"><input type="radio" id="english" name="language" value="1" onclick="window.loadEnglish();"><span>English</span></label>
+                            <label class="lang-choice" id="german_label" for="german"><input type="radio" id="german" name="language" value="0" onclick="window.loadGerman();"><span>Deutsch</span></label>
+                            <label class="lang-choice" id="chinese_label" for="chinese"><input type="radio" id="chinese" name="language" value="2" onclick="window.loadChinese();"><span>简体中文</span></label>
+                        </div>
+                        <!-- i18n-zh:end -->
                     </td>
                 </tr>
                 <tr>
@@ -191,7 +189,7 @@
                     <td></td>
                     <td></td>
                    <td>
-                        <button onclick="window.showMods();">Mods</button>
+                        <button onclick="window.showMods();" id="mods_button">Mods</button>
                     </td>
 
                 </tr>
