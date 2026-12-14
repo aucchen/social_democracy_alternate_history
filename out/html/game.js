@@ -515,6 +515,40 @@
           _populateOptions();
           if (window.dendryUI.language == "zh-CN") { $('#chinese')[0].checked = true; }
       };
+      var _attachedAudio = null;
+      function refreshAudioDisplay(song) {
+          var now_playing = document.getElementById('currently_playing');
+          if (!now_playing) { return; }
+          var uiRef = window.dendryUI;
+          var audioEl = uiRef && uiRef.currentAudio;
+          if (audioEl && audioEl !== _attachedAudio) {
+              _attachedAudio = audioEl;
+              audioEl.addEventListener('play', function() { refreshAudioDisplay(); });
+              audioEl.addEventListener('loadedmetadata', function() { refreshAudioDisplay(); });
+          }
+          var raw = song || (audioEl && (audioEl.currentSrc || audioEl.src)) || (uiRef && uiRef.currentAudioURL) || '';
+          now_playing.textContent = window.i18nZh.formatTrack(raw);
+      }
+      window.updateAudio = refreshAudioDisplay;
+      var _showOptions = window.showOptions;
+      window.showOptions = function() {
+          _showOptions();
+          refreshAudioDisplay();
+      };
+      var _dendryModifyUI_audio = window.dendryModifyUI;
+      window.dendryModifyUI = function(dendryUI) {
+          var r = _dendryModifyUI_audio ? _dendryModifyUI_audio(dendryUI) : undefined;
+          if (dendryUI && dendryUI.audio && !dendryUI._i18nAudioWrapped) {
+              var origAudio = dendryUI.audio;
+              dendryUI._i18nAudioWrapped = true;
+              dendryUI.audio = function() {
+                  var res = origAudio.apply(this, arguments);
+                  refreshAudioDisplay();
+                  return res;
+              };
+          }
+          return r;
+      };
   }());
   // i18n-zh:end
 

@@ -992,6 +992,37 @@
       var label = titles[sid] || titles[sid.split('.')[0]] || sid;
       return label + '（' + ts + '）';
     },
+    // Song filename -> readable bilingual title for Options "Currently playing"
+    formatTrack: function(song) {
+      if (!song) { return ''; }
+      var clean = String(song).split('?')[0].split('#')[0];
+      var base = clean.split('/').pop() || '';
+      try { base = decodeURIComponent(base); } catch (e) {}
+      var TRACK_TITLES = {
+        "AUF_HOHEN_BERGEN_noise_reduced.mp3": "《在高山上》（Auf hohen Bergen）",
+        "BAUERNKAPELLE.mp3": "《在窗边》（Beim Fensterln）",
+        "FruhlingsliedMendelssohn.mp3": "门德尔松《春之歌》（Frühlingslied）",
+        "LiedDerPompadour.mp3": "《蓬帕杜尔之歌》（Lied der Pompadour）",
+        "MarekWeber.mp3": "《姑娘，怎能如此忠贞》（Fräulein, wie kann man nur so treu sein）",
+        "DERLINDENBAUM_normalized.mp3": "舒伯特《菩提树》（Der Lindenbaum）",
+        "Das_lila_lied_normalized.mp3": "《紫罗兰之歌》（Das lila Lied）",
+        "Liebesleid_normalized.mp3": "克莱斯勒《爱的忧伤》（Liebesleid）",
+        "SozialistenMarsch.mp3": "《社会主义者进行曲》（Sozialisten-Marsch）",
+        "Wann_wir_schreiten_Seit_an_Seit.mp3": "《当我们并肩前行》（Wann wir schreiten Seit’ an Seit’）",
+        "ZurSonne_zurFreiheit.mp3": "《向着太阳，向着自由》（Zur Sonne, zur Freiheit）",
+        "arbeiter_marseille.mp3": "《德国工人马赛曲》（Deutsche Arbeiter-Marseillaise）",
+        "Internationale-de_normalized.ogg": "《国际歌（德语版）》（Die Internationale）",
+        "KommSusserTod.mp3": "巴赫《来吧，甜美的死亡》（Komm, süßer Tod）",
+        "Warszawianka.mp3": "《华沙革命歌》（Warszawianka）",
+        "ironfront_normalized.mp3": "《钢铁阵线进行曲》（Marsch der Eisernen Front）",
+        "A_las_barricadas.ogg": "《奔向街垒》（A Las Barricadas）",
+        "workers_of_vienna_normalized.mp3": "《维也纳的工人们》（Die Arbeiter von Wien）"
+      };
+      if (api.active && Object.prototype.hasOwnProperty.call(TRACK_TITLES, base)) {
+        return TRACK_TITLES[base];
+      }
+      return base;
+    },
     // Switch to Chinese (zh=true) or fully back to English (zh=false)
     apply: function(zh) {
       api.active = !!zh;
@@ -1000,12 +1031,14 @@
       api._setMisc(zh);
       api.translateSceneChrome();
       if (window.updateSaveButtons) { window.updateSaveButtons(); }
+      if (window.updateAudio) { window.updateAudio(); }
     },
     // Used after the German loader ran: German never translated these, restore English only for them
     restoreExtras: function() {
       api.active = false;
       api._setIds(false, EXTRA_IDS);
       api._setMisc(false);
+      if (window.updateAudio) { window.updateAudio(); }
     }
   };
   window.i18nZh = api;
