@@ -1,0 +1,1107 @@
+{
+  "language": "zh-CN",
+  "kind": "dynamic",
+  "entries": [
+    {
+      "id": "dynamic::Adenauer",
+      "file": "dynamic",
+      "scene_id": "spd_candidate",
+      "type": "dynamic",
+      "source": "Adenauer",
+      "source_hash": "4bd4312b879bf51f",
+      "target": "阿登纳",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Adolf Hitler of the NSDAP",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Adolf Hitler of the NSDAP",
+      "source_hash": "32b2553e147e51fe",
+      "target": "纳粹党的阿道夫·希特勒",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Albert Einstein, scientist",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Albert Einstein, scientist",
+      "source_hash": "a323c25182ad05f7",
+      "target": "科学家阿尔伯特·爱因斯坦",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Braun",
+      "file": "dynamic",
+      "scene_id": "chancellor,president,spd_candidate",
+      "type": "dynamic",
+      "source": "Braun",
+      "source_hash": "8a446a936d39871c",
+      "target": "布劳恩",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry",
+        "source/scenes/events/death_of_muller.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/events/march_on_berlin.scene.dry",
+        "source/scenes/events/panzerkreuzer.scene.dry",
+        "source/scenes/events/presidential_election_1932.scene.dry",
+        "source/scenes/events/unemployment_insurance_1.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Breitscheid",
+      "file": "dynamic",
+      "scene_id": "chancellor",
+      "type": "dynamic",
+      "source": "Breitscheid",
+      "source_hash": "91c8e5621bd322de",
+      "target": "布赖特沙伊德",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_muller.scene.dry",
+        "source/scenes/events/election_1928.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Brüning",
+      "file": "dynamic",
+      "scene_id": "chancellor",
+      "type": "dynamic",
+      "source": "Brüning",
+      "source_hash": "8052b47c2775ea65",
+      "target": "布吕宁",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_muller.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/events/unemployment_insurance_1.scene.dry",
+        "source/scenes/events/vote_of_no_confidence.scene.dry",
+        "source/scenes/government_affairs/coalition_affairs.scene.dry",
+        "source/scenes/government_affairs/dealing_with_toleration.scene.dry",
+        "source/scenes/party_affairs/inter_party_relationships.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Bumke (acting)",
+      "file": "dynamic",
+      "scene_id": "president",
+      "type": "dynamic",
+      "source": "Bumke (acting)",
+      "source_hash": "59a82fec87d4e0d6",
+      "target": "布姆克（代理）",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Carl von Ossietzky, journalist",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Carl von Ossietzky, journalist",
+      "source_hash": "a58adb994cf974fc",
+      "target": "记者卡尔·冯·奥西茨基",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Conciliators",
+      "file": "dynamic",
+      "scene_id": "kpd_candidate,kpd_ultimatum_timer",
+      "type": "dynamic",
+      "source": "Conciliators",
+      "source_hash": "72db32a96dca7135",
+      "target": "调和派",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry",
+        "source/scenes/events/kpd_goals.scene.dry",
+        "source/scenes/events/kpd_goals_2.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::DDP",
+      "file": "dynamic",
+      "scene_id": "ddp_name",
+      "type": "dynamic",
+      "source": "DDP",
+      "source_hash": "5df748fd8e021b17",
+      "target": "民主党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "keep",
+      "files": [
+        "source/scenes/root.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::DNVP",
+      "file": "dynamic",
+      "scene_id": "agriculture_minister_party,interior_minister_party,justice_minister_party",
+      "type": "dynamic",
+      "source": "DNVP",
+      "source_hash": "109a09f40eb832e9",
+      "target": "民族人民党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "keep",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/root.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::DStP",
+      "file": "dynamic",
+      "scene_id": "ddp_name",
+      "type": "dynamic",
+      "source": "DStP",
+      "source_hash": "494d8e03406c91c4",
+      "target": "国家党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/ddp_dstp.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::DVP",
+      "file": "dynamic",
+      "scene_id": "economic_minister_party,finance_minister_party,foreign_minister_party",
+      "type": "dynamic",
+      "source": "DVP",
+      "source_hash": "0fb81cd3872326d9",
+      "target": "人民党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "keep",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/events/schacht_vs_hilferding.scene.dry",
+        "source/scenes/events/unemployment_insurance_1.scene.dry",
+        "source/scenes/events/vote_of_no_confidence.scene.dry",
+        "source/scenes/root.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Eckener",
+      "file": "dynamic",
+      "scene_id": "spd_candidate",
+      "type": "dynamic",
+      "source": "Eckener",
+      "source_hash": "db277198fe2847a3",
+      "target": "埃肯纳",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Einstein",
+      "file": "dynamic",
+      "scene_id": "spd_candidate",
+      "type": "dynamic",
+      "source": "Einstein",
+      "source_hash": "a8de696d886a85d1",
+      "target": "爱因斯坦",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Empty",
+      "file": "dynamic",
+      "scene_id": "chancellor",
+      "type": "dynamic",
+      "source": "Empty",
+      "source_hash": "c6c094bc0054f9cb",
+      "target": "空缺",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Ernst Thälmann of the KPD",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Ernst Thälmann of the KPD",
+      "source_hash": "b3de8187c66a03aa",
+      "target": "德共的恩斯特·台尔曼",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Franz Seldte of the Stahlhelm/DNVP",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Franz Seldte of the Stahlhelm/DNVP",
+      "source_hash": "cc7092e254db01ca",
+      "target": "钢盔团/民族人民党的弗朗茨·泽尔特",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Gessler",
+      "file": "dynamic",
+      "scene_id": "spd_candidate",
+      "type": "dynamic",
+      "source": "Gessler",
+      "source_hash": "64568ae361d8ed57",
+      "target": "格斯勒",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Goebbels",
+      "file": "dynamic",
+      "scene_id": "nsdap_leader",
+      "type": "dynamic",
+      "source": "Goebbels",
+      "source_hash": "421d4097fd388b41",
+      "target": "戈培尔",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/government_affairs/deport_hitler.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Goring",
+      "file": "dynamic",
+      "scene_id": "president",
+      "type": "dynamic",
+      "source": "Goring",
+      "source_hash": "b088b6565b9f2679",
+      "target": "戈林",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Großmann (acting)",
+      "file": "dynamic",
+      "scene_id": "president",
+      "type": "dynamic",
+      "source": "Großmann (acting)",
+      "source_hash": "d437962220c0a95f",
+      "target": "格罗斯曼（代理）",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Göring",
+      "file": "dynamic",
+      "scene_id": "nsdap_candidate,president",
+      "type": "dynamic",
+      "source": "Göring",
+      "source_hash": "9ca3200d3e509592",
+      "target": "戈林",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry",
+        "source/scenes/events/presidential_election_1932.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Heinrich Mann, writer",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Heinrich Mann, writer",
+      "source_hash": "24da09790d094ee8",
+      "target": "作家海因里希·曼",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Hermann Göring of the NSDAP",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Hermann Göring of the NSDAP",
+      "source_hash": "2163d6ab53869c6e",
+      "target": "纳粹党的赫尔曼·戈林",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Hindenburg",
+      "file": "dynamic",
+      "scene_id": "president",
+      "type": "dynamic",
+      "source": "Hindenburg",
+      "source_hash": "c7d9c54135a9a88f",
+      "target": "兴登堡",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/events/presidential_election_1932.scene.dry",
+        "source/scenes/root.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Hitler",
+      "file": "dynamic",
+      "scene_id": "chancellor,nsdap_candidate,nsdap_leader",
+      "type": "dynamic",
+      "source": "Hitler",
+      "source_hash": "432eb0971e08b06c",
+      "target": "希特勒",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/hitler_chancellor.scene.dry",
+        "source/scenes/events/march_on_berlin.scene.dry",
+        "source/scenes/events/presidential_election_1932.scene.dry",
+        "source/scenes/root.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::I",
+      "file": "dynamic",
+      "scene_id": "agriculture_minister_party,chancellor_party,economic_minister_party,finance_minister_party,foreign_minister_party,interior_minister_party,justice_minister_party,labor_minister_party,reichswehr_minister_party",
+      "type": "dynamic",
+      "source": "I",
+      "source_hash": "a83dd0ccbffe39d0",
+      "target": "无党派",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/events/march_on_berlin.scene.dry",
+        "source/scenes/events/papen_chancellor.scene.dry",
+        "source/scenes/events/schacht_vs_hilferding.scene.dry",
+        "source/scenes/events/unemployment_insurance_1.scene.dry",
+        "source/scenes/events/vote_of_no_confidence.scene.dry",
+        "source/scenes/root.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Juchacz",
+      "file": "dynamic",
+      "scene_id": "spd_candidate",
+      "type": "dynamic",
+      "source": "Juchacz",
+      "source_hash": "59ceee72a627781e",
+      "target": "尤哈茨",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::KPD",
+      "file": "dynamic",
+      "scene_id": "chancellor_party,enemies",
+      "type": "dynamic",
+      "source": "KPD",
+      "source_hash": "9138e6b3809eabcd",
+      "target": "德共",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "keep",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/party_affairs/enemies.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Konrad Adenauer of the Center Party",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Konrad Adenauer of the Center Party",
+      "source_hash": "2609f47be9e7bead",
+      "target": "中央党的康拉德·阿登纳",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Kurt Schumacher of the SPD",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Kurt Schumacher of the SPD",
+      "source_hash": "c2db57450b2ec465",
+      "target": "社民党的库尔特·舒马赫",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Mann",
+      "file": "dynamic",
+      "scene_id": "spd_candidate",
+      "type": "dynamic",
+      "source": "Mann",
+      "source_hash": "3d0ac364ae2bf7b7",
+      "target": "海因里希·曼",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Marie Juchacz of the SPD",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Marie Juchacz of the SPD",
+      "source_hash": "dd819649a5cedd16",
+      "target": "社民党的玛丽·尤哈茨",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Marx",
+      "file": "dynamic",
+      "scene_id": "chancellor",
+      "type": "dynamic",
+      "source": "Marx",
+      "source_hash": "36b255b8700a22fd",
+      "target": "威廉·马克思",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/root.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Munzenberg",
+      "file": "dynamic",
+      "scene_id": "president",
+      "type": "dynamic",
+      "source": "Munzenberg",
+      "source_hash": "66c76409dc1411c2",
+      "target": "明岑贝格",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Müller",
+      "file": "dynamic",
+      "scene_id": "chancellor",
+      "type": "dynamic",
+      "source": "Müller",
+      "source_hash": "a78429899bb825ce",
+      "target": "米勒",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_muller.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/panzerkreuzer.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Münzenberg",
+      "file": "dynamic",
+      "scene_id": "kpd_candidate,president,spd_candidate",
+      "type": "dynamic",
+      "source": "Münzenberg",
+      "source_hash": "2caea988c3fcb7f5",
+      "target": "明岑贝格",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::NSDAP",
+      "file": "dynamic",
+      "scene_id": "chancellor_party,enemies",
+      "type": "dynamic",
+      "source": "NSDAP",
+      "source_hash": "6e5e65e0c82029e7",
+      "target": "纳粹党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "keep",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/hitler_chancellor.scene.dry",
+        "source/scenes/events/march_on_berlin.scene.dry",
+        "source/scenes/events/presidential_election_1932.scene.dry",
+        "source/scenes/party_affairs/enemies.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Ossietzky",
+      "file": "dynamic",
+      "scene_id": "spd_candidate",
+      "type": "dynamic",
+      "source": "Ossietzky",
+      "source_hash": "1f5dfb63bd44f2f1",
+      "target": "奥西茨基",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Otto Braun of the SPD",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Otto Braun of the SPD",
+      "source_hash": "5efbf591770f6105",
+      "target": "社民党的奥托·布劳恩",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Otto Gessler, independent formerly of the DDP",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Otto Gessler, independent formerly of the DDP",
+      "source_hash": "fc0f1c2954cac8da",
+      "target": "原民主党出身的无党派候选人奥托·格斯勒",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Papen",
+      "file": "dynamic",
+      "scene_id": "chancellor",
+      "type": "dynamic",
+      "source": "Papen",
+      "source_hash": "8da0063496fcaab3",
+      "target": "帕彭",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/march_on_berlin.scene.dry",
+        "source/scenes/events/papen_chancellor.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::SPD",
+      "file": "dynamic",
+      "scene_id": "agriculture_minister_party,chancellor_party,economic_minister_party,finance_minister_party,foreign_minister_party,interior_minister_party,justice_minister_party,labor_minister_party,reichswehr_minister_party",
+      "type": "dynamic",
+      "source": "SPD",
+      "source_hash": "94424ddcbe29778d",
+      "target": "社民党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "keep",
+      "files": [
+        "source/scenes/events/death_of_muller.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/panzerkreuzer.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Schleicher",
+      "file": "dynamic",
+      "scene_id": "chancellor",
+      "type": "dynamic",
+      "source": "Schleicher",
+      "source_hash": "8e482ec74f85e55f",
+      "target": "施莱歇尔",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Schumacher",
+      "file": "dynamic",
+      "scene_id": "spd_candidate",
+      "type": "dynamic",
+      "source": "Schumacher",
+      "source_hash": "b33d12f2e43e143e",
+      "target": "舒马赫",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Seldte",
+      "file": "dynamic",
+      "scene_id": "nsdap_candidate",
+      "type": "dynamic",
+      "source": "Seldte",
+      "source_hash": "b8dd76644f40a224",
+      "target": "泽尔特",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Severing",
+      "file": "dynamic",
+      "scene_id": "interior_minister",
+      "type": "dynamic",
+      "source": "Severing",
+      "source_hash": "5efec554ed9e7822",
+      "target": "泽韦林",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/election_1928.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Thalmann",
+      "file": "dynamic",
+      "scene_id": "president",
+      "type": "dynamic",
+      "source": "Thalmann",
+      "source_hash": "fe0203dbd8a83a99",
+      "target": "台尔曼",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Thälmann",
+      "file": "dynamic",
+      "scene_id": "chancellor,kpd_candidate,president,spd_candidate",
+      "type": "dynamic",
+      "source": "Thälmann",
+      "source_hash": "51492eac91b6ee9b",
+      "target": "台尔曼",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/events/presidential_election_1932.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Wels",
+      "file": "dynamic",
+      "scene_id": "chancellor",
+      "type": "dynamic",
+      "source": "Wels",
+      "source_hash": "2d8a933d841b96ee",
+      "target": "韦尔斯",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_muller.scene.dry",
+        "source/scenes/events/election_1928.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Willi Münzenberg of the KPD",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "Willi Münzenberg of the KPD",
+      "source_hash": "b18bc033f1e43ca4",
+      "target": "德共的威利·明岑贝格",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Wirth",
+      "file": "dynamic",
+      "scene_id": "chancellor,interior_minister",
+      "type": "dynamic",
+      "source": "Wirth",
+      "source_hash": "38582729c649ae71",
+      "target": "维尔特",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_muller.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/vote_of_no_confidence.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Z",
+      "file": "dynamic",
+      "scene_id": "agriculture_minister_party,chancellor_party,economic_minister_party,finance_minister_party,foreign_minister_party,interior_minister_party,justice_minister_party,labor_minister_party",
+      "type": "dynamic",
+      "source": "Z",
+      "source_hash": "bbeebd879e1dff69",
+      "target": "中央党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_muller.scene.dry",
+        "source/scenes/events/election_1928.scene.dry",
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/events/unemployment_insurance_1.scene.dry",
+        "source/scenes/events/vote_of_no_confidence.scene.dry",
+        "source/scenes/government_affairs/coalition_affairs.scene.dry",
+        "source/scenes/government_affairs/dealing_with_toleration.scene.dry",
+        "source/scenes/root.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::Z ",
+      "file": "dynamic",
+      "scene_id": "chancellor_party",
+      "type": "dynamic",
+      "source": "Z ",
+      "source_hash": "2081cbb36b9d0cb7",
+      "target": "中央党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/kpd_vote_of_no_confidence.scene.dry",
+        "source/scenes/events/unemployment_insurance_1.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::anti-democratic parties",
+      "file": "dynamic",
+      "scene_id": "enemies",
+      "type": "dynamic",
+      "source": "anti-democratic parties",
+      "source_hash": "ee04ddc9524d7e96",
+      "target": "反民主政党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/party_affairs/enemies.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::bourgeois parties",
+      "file": "dynamic",
+      "scene_id": "enemies",
+      "type": "dynamic",
+      "source": "bourgeois parties",
+      "source_hash": "301a3a8b348147ba",
+      "target": "资产阶级政党",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/party_affairs/enemies.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::centrist",
+      "file": "dynamic",
+      "scene_id": "ideology",
+      "type": "dynamic",
+      "source": "centrist",
+      "source_hash": "2426dd7787971894",
+      "target": "中派",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/party_affairs/ideology.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::democratic",
+      "file": "dynamic",
+      "scene_id": "major_curriculum,minor_curriculum",
+      "type": "dynamic",
+      "source": "democratic",
+      "source_hash": "f9070e8db0018ad6",
+      "target": "民主教育",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/government_affairs/education_science.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::far right",
+      "file": "dynamic",
+      "scene_id": "enemies",
+      "type": "dynamic",
+      "source": "far right",
+      "source_hash": "5eccf408dd4b7dd3",
+      "target": "极右翼",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/party_affairs/enemies.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::humanist",
+      "file": "dynamic",
+      "scene_id": "major_curriculum,minor_curriculum",
+      "type": "dynamic",
+      "source": "humanist",
+      "source_hash": "ff77e6df97957eec",
+      "target": "人文教育",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/government_affairs/education_science.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::labor",
+      "file": "dynamic",
+      "scene_id": "ideology",
+      "type": "dynamic",
+      "source": "labor",
+      "source_hash": "3236c2112dab28cc",
+      "target": "劳工派",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/party_affairs/ideology.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::left",
+      "file": "dynamic",
+      "scene_id": "ideology",
+      "type": "dynamic",
+      "source": "left",
+      "source_hash": "360f84035942243c",
+      "target": "左派",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/party_affairs/ideology.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::reformist",
+      "file": "dynamic",
+      "scene_id": "ideology",
+      "type": "dynamic",
+      "source": "reformist",
+      "source_hash": "0b537f9bb29527aa",
+      "target": "改良派",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/party_affairs/ideology.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::scientific",
+      "file": "dynamic",
+      "scene_id": "major_curriculum,minor_curriculum",
+      "type": "dynamic",
+      "source": "scientific",
+      "source_hash": "8592edc04aed3012",
+      "target": "科学教育",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/government_affairs/education_science.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::the independent republican candidate Hugo Eckener",
+      "file": "dynamic",
+      "scene_id": "winner_desc",
+      "type": "dynamic",
+      "source": "the independent republican candidate Hugo Eckener",
+      "source_hash": "cf3ff86bf9f6759c",
+      "target": "独立共和派候选人胡戈·埃肯纳",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/events/death_of_hindenburg_president.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::traditional",
+      "file": "dynamic",
+      "scene_id": "major_curriculum,minor_curriculum",
+      "type": "dynamic",
+      "source": "traditional",
+      "source_hash": "663666ccaaa4452e",
+      "target": "传统教育",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/government_affairs/education_science.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::vocational",
+      "file": "dynamic",
+      "scene_id": "major_curriculum,minor_curriculum",
+      "type": "dynamic",
+      "source": "vocational",
+      "source_hash": "cfc3eea2eae69d78",
+      "target": "职业教育",
+      "status": "translated",
+      "used_in_logic": true,
+      "suggest": "",
+      "files": [
+        "source/scenes/government_affairs/education_science.scene.dry"
+      ]
+    },
+    {
+      "id": "dynamic::von Keudell",
+      "file": "dynamic",
+      "scene_id": "interior_minister",
+      "type": "dynamic",
+      "source": "von Keudell",
+      "source_hash": "4778664b323c0280",
+      "target": "冯·科伊德尔",
+      "status": "translated",
+      "used_in_logic": false,
+      "suggest": "",
+      "files": [
+        "source/scenes/root.scene.dry"
+      ]
+    }
+  ]
+}

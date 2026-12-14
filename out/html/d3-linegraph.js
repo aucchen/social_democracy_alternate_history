@@ -47,12 +47,12 @@ d3.linegraph = function(noTicks, noDots, parties, partyColors, partyNames, dataM
       const xScale = d3.scaleUtc([new Date(1928, 0), addMonths(maxDate, additionalMonths)], [marginLeft, width - marginRight]);
 
       var xaxis = d3.axisBottom()
-        .tickFormat(d3.timeFormat('%b %Y'))
+        .tickFormat(d3.timeFormat(window.i18nZh ? window.i18nZh.dateFormat() : '%b %Y') /* i18n-zh */)
         .tickValues(dates)
         .scale(xScale);
       if (noTicks) {
         xaxis = d3.axisBottom()
-        .tickFormat(d3.timeFormat('%b %Y'))
+        .tickFormat(d3.timeFormat(window.i18nZh ? window.i18nZh.dateFormat() : '%b %Y') /* i18n-zh */)
         .ticks(10)
         .scale(xScale);
       }
@@ -153,7 +153,7 @@ d3.linegraph = function(noTicks, noDots, parties, partyColors, partyNames, dataM
       svg.selectAll(".labels")
         .data(series)
         .enter().append("text")
-        .text(s => partyNames[s[0].series])
+        .text(s => window.i18nZh ? window.i18nZh.chart(partyNames[s[0].series]) : partyNames[s[0].series]) /* i18n-zh */
         .attr("series", s => s[0].series)
         .attr("font-size", "0.8em")
         .attr("class", s => s[0].series + "-label party-label")

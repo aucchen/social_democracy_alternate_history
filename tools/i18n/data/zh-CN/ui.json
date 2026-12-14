@@ -1,0 +1,636 @@
+{
+  "language": "zh-CN",
+  "kind": "ui",
+  "entries": [
+    {
+      "id": "out/html/index.html::main_tab::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "main_tab",
+      "type": "dom_id",
+      "source": "Main",
+      "source_hash": "eb814be3ca3b78c0",
+      "target": "总览",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::politics_tab::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "politics_tab",
+      "type": "dom_id",
+      "source": "Politics",
+      "source_hash": "d0c46ac3c9a32cf3",
+      "target": "政治",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::paramilitary_tab::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "paramilitary_tab",
+      "type": "dom_id",
+      "source": "Defense",
+      "source_hash": "6d3b491cc4b3b8c9",
+      "target": "防务",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::poll_tab::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "poll_tab",
+      "type": "dom_id",
+      "source": "Polls",
+      "source_hash": "996729458535904a",
+      "target": "民调",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::stats-link::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "stats-link",
+      "type": "dom_id",
+      "source": "Library",
+      "source_hash": "dc20b3d5d2cddf82",
+      "target": "资料库",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::save-link::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "save-link",
+      "type": "dom_id",
+      "source": "Save/Load",
+      "source_hash": "f8e8b5cb5259f7f2",
+      "target": "存档/读档",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::options-link::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "options-link",
+      "type": "dom_id",
+      "source": "Options",
+      "source_hash": "d0db8b5e364b6989",
+      "target": "选项",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::currently_playing_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "currently_playing_text",
+      "type": "dom_id",
+      "source": "Currently playing:",
+      "source_hash": "313a73601252818a",
+      "target": "正在播放：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::music_header_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "music_header_text",
+      "type": "dom_id",
+      "source": "Music",
+      "source_hash": "6eb00b4b2614a144",
+      "target": "音乐",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::next_song_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "next_song_text",
+      "type": "dom_id",
+      "source": "Next song",
+      "source_hash": "b341d97aa6ca8e54",
+      "target": "下一曲",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::settings_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "settings_text",
+      "type": "dom_id",
+      "source": "Settings",
+      "source_hash": "74a883a037bc227f",
+      "target": "设置",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::backgrounds_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "backgrounds_text",
+      "type": "dom_id",
+      "source": "Backgrounds:",
+      "source_hash": "709a31b1d671d289",
+      "target": "背景图片：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::event_images_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "event_images_text",
+      "type": "dom_id",
+      "source": "Event images:",
+      "source_hash": "5fb0b5729861623b",
+      "target": "事件配图：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::animations_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "animations_text",
+      "type": "dom_id",
+      "source": "Animations:",
+      "source_hash": "b5ebc62cc3345906",
+      "target": "过渡动画：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::music_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "music_text",
+      "type": "dom_id",
+      "source": "Music:",
+      "source_hash": "dd20d8ad3f2e6725",
+      "target": "背景音乐：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::color_scheme_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "color_scheme_text",
+      "type": "dom_id",
+      "source": "Color scheme:",
+      "source_hash": "a01f55517a02dee1",
+      "target": "配色方案：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::light_mode_label::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "light_mode_label",
+      "type": "dom_id",
+      "source": "Light mode",
+      "source_hash": "b4fcfbee4fb937d7",
+      "target": "浅色模式",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::dark_mode_label::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "dark_mode_label",
+      "type": "dom_id",
+      "source": "Dark mode",
+      "source_hash": "9b7878aef90b527c",
+      "target": "深色模式",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::font_size_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "font_size_text",
+      "type": "dom_id",
+      "source": "Font size:",
+      "source_hash": "9b32429783199464",
+      "target": "字体大小：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::decrease_font_button::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "decrease_font_button",
+      "type": "dom_id",
+      "source": "- decrease",
+      "source_hash": "9866d6c1afc6d754",
+      "target": "- 缩小",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::increase_font_button::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "increase_font_button",
+      "type": "dom_id",
+      "source": "+ increase",
+      "source_hash": "27aeedac80ea49ad",
+      "target": "+ 放大",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::import_save_label::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "import_save_label",
+      "type": "dom_id",
+      "source": "Import save file:",
+      "source_hash": "23b22ea141e7b7c6",
+      "target": "导入存档文件：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::language_text::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "language_text",
+      "type": "dom_id",
+      "source": "Language (will restart game):",
+      "source_hash": "a04ee43b24c1fe15",
+      "target": "语言（切换将重启当前局）：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::volume_label::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "volume_label",
+      "type": "dom_id",
+      "source": "Volume:",
+      "source_hash": "b2c7cfd6f22f98f9",
+      "target": "音量：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::mods_button::dom_id::0",
+      "file": "out/html/index.html",
+      "scene_id": "mods_button",
+      "type": "dom_id",
+      "source": "Mods",
+      "source_hash": "6e58b577a084052a",
+      "target": "模组",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::delete_button::dom_class::0",
+      "file": "out/html/index.html",
+      "scene_id": "delete_button",
+      "type": "dom_class",
+      "source": "Delete",
+      "source_hash": "e2d0a54968ead24e",
+      "target": "删除",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::export_button::dom_class::0",
+      "file": "out/html/index.html",
+      "scene_id": "export_button",
+      "type": "dom_class",
+      "source": "Export",
+      "source_hash": "3664895579f0a7e6",
+      "target": "导出",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::load_button::dom_class::0",
+      "file": "out/html/index.html",
+      "scene_id": "load_button",
+      "type": "dom_class",
+      "source": "Load",
+      "source_hash": "8a6bdb6b18da586f",
+      "target": "读取",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::label_on::dom_class::0",
+      "file": "out/html/index.html",
+      "scene_id": "label_on",
+      "type": "dom_class",
+      "source": "On",
+      "source_hash": "130011756125313c",
+      "target": "开",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::label_off::dom_class::0",
+      "file": "out/html/index.html",
+      "scene_id": "label_off",
+      "type": "dom_class",
+      "source": "Off",
+      "source_hash": "ca7981b46ecf2c17",
+      "target": "关",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::close_button::dom_class::0",
+      "file": "out/html/index.html",
+      "scene_id": "close_button",
+      "type": "dom_class",
+      "source": "Close",
+      "source_hash": "7d9eb7acb13e2462",
+      "target": "关闭",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::save_button_save::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "save_button_save",
+      "type": "js",
+      "source": "Save",
+      "source_hash": "1509f561f2416598",
+      "target": "保存",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::save_button_load::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "save_button_load",
+      "type": "js",
+      "source": "Load",
+      "source_hash": "8a6bdb6b18da586f",
+      "target": "读取",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::pause::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "pause",
+      "type": "js",
+      "source": "Pause",
+      "source_hash": "858e4ba7a29fd38b",
+      "target": "暂停",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::play::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "play",
+      "type": "js",
+      "source": "Play",
+      "source_hash": "436e61016e26fcb7",
+      "target": "播放",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::polls_unavailable_alert::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "polls_unavailable_alert",
+      "type": "js",
+      "source": "Polls are not available in historical mode.",
+      "source_hash": "c5dae5818bd58d47",
+      "target": "历史模式下无法查看民调。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::pinned_cards_description::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "pinned_cards_description",
+      "type": "js",
+      "source": "Advisor cards - actions are only usable once per 6 months.",
+      "source_hash": "7c470d9310600579",
+      "target": "顾问卡牌——每 6 个月仅可使用一次行动。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::auto_slot_prefix::js::0",
+      "file": "out/html/index.html",
+      "scene_id": "auto_slot_prefix",
+      "type": "js",
+      "source": "Auto-",
+      "source_hash": "6ae64a7d59ec8e76",
+      "target": "自动-",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::empty_save_slot::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "empty_save_slot",
+      "type": "js",
+      "source": "Empty",
+      "source_hash": "c6c094bc0054f9cb",
+      "target": "空存档位",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::hand_description::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "hand_description",
+      "type": "js",
+      "source": "Hand - click a card to play.",
+      "source_hash": "5b4b5c0d85b446ef",
+      "target": "手牌——点击卡牌打出。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::deck_description::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "deck_description",
+      "type": "js",
+      "source": "Decks - click a deck to draw a card.",
+      "source_hash": "fe86dce874b56f86",
+      "target": "牌堆——点击牌堆抽取卡牌。",
+      "status": "translated"
+    },
+    {
+      "id": "source/scenes/main.scene.dry::advisors_available::js::0",
+      "file": "source/scenes/main.scene.dry",
+      "scene_id": "advisors_available",
+      "type": "js",
+      "source": "Advisors - an action is available.",
+      "source_hash": "367212dec3da73cc",
+      "target": "顾问——当前可执行行动。",
+      "status": "translated"
+    },
+    {
+      "id": "source/scenes/main.scene.dry::advisors_cooldown_1::js::0",
+      "file": "source/scenes/main.scene.dry",
+      "scene_id": "advisors_cooldown_1",
+      "type": "js",
+      "source": "Advisors - next action available in 1 month.",
+      "source_hash": "03829a4da912011c",
+      "target": "顾问——距下次可执行行动还有 1 个月。",
+      "status": "translated"
+    },
+    {
+      "id": "source/scenes/main.scene.dry::advisors_cooldown_n::js::0",
+      "file": "source/scenes/main.scene.dry",
+      "scene_id": "advisors_cooldown_n",
+      "type": "js",
+      "source": "Advisors - next action available in {n} months.",
+      "source_hash": "ed72b21f0a298ceb",
+      "target": "顾问——距下次可执行行动还有 {n} 个月。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::pinned_default::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "pinned_default",
+      "type": "js",
+      "source": "Pinned cards - click a card to play.",
+      "source_hash": "a2e50902c7729c05",
+      "target": "固定卡牌——点击卡牌打出。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::game_over_msg::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "game_over_msg",
+      "type": "js",
+      "source": "Game Over (reload to read again)",
+      "source_hash": "3754115451b99592",
+      "target": "游戏结束（刷新页面可重读）",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::continue_choice::js::0",
+      "file": "out/html/game.js",
+      "scene_id": "continue_choice",
+      "type": "js",
+      "source": "Continue...",
+      "source_hash": "e25820cc5418c789",
+      "target": "继续……",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::saved::alert::0",
+      "file": "out/html/game.js",
+      "scene_id": "saved",
+      "type": "alert",
+      "source": "Saved.",
+      "source_hash": "fca046ccd586c67f",
+      "target": "已保存。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::loaded::alert::0",
+      "file": "out/html/game.js",
+      "scene_id": "loaded",
+      "type": "alert",
+      "source": "Loaded.",
+      "source_hash": "1a104466dc83f747",
+      "target": "已读取。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::no_save::alert::0",
+      "file": "out/html/game.js",
+      "scene_id": "no_save",
+      "type": "alert",
+      "source": "No save available.",
+      "source_hash": "c3b4b45b0f5a2765",
+      "target": "该槽位暂无存档。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.js::saves_disabled::alert::0",
+      "file": "out/html/game.js",
+      "scene_id": "saves_disabled",
+      "type": "alert",
+      "source": "Saving and loading is currently disabled.",
+      "source_hash": "6a6d1a471cee3f59",
+      "target": "当前模式下存档与读档已禁用。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/d3-linegraph.js::Others::chart::0",
+      "file": "out/html/d3-linegraph.js",
+      "scene_id": "Others",
+      "type": "chart",
+      "source": "Others",
+      "source_hash": "ebdad9ba4c5e3ce0",
+      "target": "其他政党",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/d3-linegraph.js::Other::chart::0",
+      "file": "out/html/d3-linegraph.js",
+      "scene_id": "Other",
+      "type": "chart",
+      "source": "Other",
+      "source_hash": "f97e9da0e3b879f0",
+      "target": "其他政党",
+      "status": "translated"
+    },
+    {
+      "id": "source/scenes/library.scene.dry::Inflation::chart::0",
+      "file": "source/scenes/library.scene.dry",
+      "scene_id": "Inflation",
+      "type": "chart",
+      "source": "Inflation",
+      "source_hash": "8b26b788a74e02a4",
+      "target": "通货膨胀率",
+      "status": "translated"
+    },
+    {
+      "id": "source/scenes/library.scene.dry::Unemployment::chart::0",
+      "file": "source/scenes/library.scene.dry",
+      "scene_id": "Unemployment",
+      "type": "chart",
+      "source": "Unemployment",
+      "source_hash": "e60718847fa1b45a",
+      "target": "失业率",
+      "status": "translated"
+    },
+    {
+      "id": "source/scenes/library.scene.dry::Center::chart::0",
+      "file": "source/scenes/library.scene.dry",
+      "scene_id": "Center",
+      "type": "chart",
+      "source": "Center",
+      "source_hash": "d946067427e930a1",
+      "target": "中央党",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/d3-linegraph.js::Z + BVP::chart::0",
+      "file": "out/html/d3-linegraph.js",
+      "scene_id": "Z + BVP",
+      "type": "chart",
+      "source": "Z + BVP",
+      "source_hash": "d196b32794830aaa",
+      "target": "中央党+巴伐利亚人民党",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/d3-linegraph.js::date_format::chart::0",
+      "file": "out/html/d3-linegraph.js",
+      "scene_id": "date_format",
+      "type": "chart",
+      "source": "%b %Y",
+      "source_hash": "e48b6d7de78b49dc",
+      "target": "%Y年%m月",
+      "status": "translated"
+    },
+    {
+      "id": "source/scenes/custom_difficulty.scene.dry::annual_income_alert::alert::0",
+      "file": "source/scenes/custom_difficulty.scene.dry",
+      "scene_id": "annual_income_alert",
+      "type": "alert",
+      "source": "Annual income must be greater than 0 in historical mode - setting to 1.",
+      "source_hash": "32427e5ee4ea4bf8",
+      "target": "历史模式下年收入必须大于 0，已自动设为 1。",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/game.css::header_by::css::0",
+      "file": "out/html/game.css",
+      "scene_id": "header_by",
+      "type": "css",
+      "source": "by",
+      "source_hash": "a7e2d26e8d15814d",
+      "target": "作者：",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::document_title::meta::0",
+      "file": "out/html/index.html",
+      "scene_id": "document_title",
+      "type": "meta",
+      "source": "Social Democracy: An Alternate History - Autumn Chen",
+      "source_hash": "7deac24f451b20b5",
+      "target": "社会民主主义：架空历史 - Autumn Chen",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::game-title::meta::0",
+      "file": "out/html/index.html",
+      "scene_id": "game-title",
+      "type": "meta",
+      "source": "Social Democracy: An Alternate History",
+      "source_hash": "2dbaa07c49a8a92d",
+      "target": "社会民主主义：架空历史",
+      "status": "translated"
+    },
+    {
+      "id": "out/html/index.html::language_name::meta::0",
+      "file": "out/html/index.html",
+      "scene_id": "language_name",
+      "type": "meta",
+      "source": "English",
+      "source_hash": "ba118bf7fc9c1aed",
+      "target": "简体中文",
+      "status": "translated"
+    }
+  ]
+}

@@ -208,12 +208,12 @@
             document.getElementById('pause-button-image').style.display = "inline";
             document.getElementById('play-button-image').style.display = "none";
             document.getElementById('pause-button');
-            document.getElementById('pause-button-text').textContent = "Pause";
+            document.getElementById('pause-button-text').textContent = window.i18nZh.t('pause'); // i18n-zh
           } else {
             window.dendryUI.currentAudio.pause();
             document.getElementById('play-button-image').style.display = "inline";
             document.getElementById('pause-button-image').style.display = "none";
-            document.getElementById('pause-button-text').textContent = "Play";
+            document.getElementById('pause-button-text').textContent = window.i18nZh.t('play'); // i18n-zh
           }
       }
   };
@@ -347,7 +347,7 @@
   // This function allows you to modify the text before it's displayed.
   // E.g. wrapping chat-like messages in spans.
   window.displayText = function(text) {
-      return text;
+      return window.i18nZh.displayText(text); // i18n-zh
   };
 
   // This function allows you to do something in response to signals.
@@ -376,7 +376,7 @@
 
   window.changeTab = function(newTab, tabId) {
       if (tabId == 'poll_tab' && dendryUI.dendryEngine.state.qualities.historical_mode) {
-          window.alert('Polls are not available in historical mode.');
+          window.alert(window.i18nZh.t('polls_unavailable_alert')); // i18n-zh
           return;
       }
       var tabButton = document.getElementById(tabId);
@@ -428,6 +428,130 @@
   window.justLoaded = true;
   window.statusTab = "status";
   window.dendryModifyUI = main;
+  // i18n-zh:begin (simplified Chinese; generated hooks, see tools/i18n)
+  (function() {
+      var _loadEnglish = window.loadEnglish;
+      var _loadGerman = window.loadGerman;
+      window.loadEnglish = function() { _loadEnglish(); window.i18nZh.apply(false); };
+      window.loadGerman = function() { _loadGerman(); window.i18nZh.restoreExtras(); };
+      window.loadChinese = function() {
+          ui.loadGame('game-zh.json');
+          dendryUI.language = "zh-CN";
+          localStorage[game.title + '_language'] = "zh-CN";
+          window.i18nZh.apply(true);
+      };
+      var _updateSaveButtons = window.updateSaveButtons;
+      window.updateSaveButtons = function() {
+          var zh = window.dendryUI.language == "zh-CN";
+          var zhSave = window.i18nZh.zh('save_button_save'), zhLoad = window.i18nZh.zh('save_button_load');
+          if (zh) {
+              for (var element of document.getElementsByClassName("save_button")) {
+                  if (element.textContent == "Save" || element.textContent == "Speichern") {
+                      element.textContent = zhSave;
+                  } else if (element.textContent == "Load" || element.textContent == "Laden") {
+                      element.textContent = zhLoad;
+                  }
+              }
+          } else {
+              _updateSaveButtons();
+              // restore English when coming back from Chinese
+              for (var element of document.getElementsByClassName("save_button")) {
+                  if (element.textContent == zhSave) { element.textContent = "Save"; }
+                  else if (element.textContent == zhLoad) { element.textContent = "Load"; }
+              }
+          }
+          var infos = document.getElementsByClassName("save_info");
+          var prefix = (window.dendryUI && window.dendryUI.save_prefix) ? window.dendryUI.save_prefix : null;
+          for (var j = 0; j < infos.length; j++) {
+              var slotId = infos[j].id ? infos[j].id.replace('save_info_', '') : null;
+              var rawTs = (prefix && slotId && localStorage[prefix + '_' + slotId])
+                  ? localStorage[prefix + '_timestamp_' + slotId]
+                  : null;
+              if (rawTs) {
+                  infos[j].textContent = window.i18nZh.formatSaveInfo(rawTs, zh);
+              } else {
+                  infos[j].textContent = window.i18nZh.formatSaveInfo(infos[j].textContent, zh);
+              }
+          }
+      };
+      var _onDisplayContent = window.onDisplayContent;
+      window.onDisplayContent = function() {
+          if (_onDisplayContent) { _onDisplayContent(); }
+          window.i18nZh.translateSceneChrome();
+      };
+      // Hook BrowserUserInterface methods directly: displayPinnedCards/Hand/Decks run AFTER
+      // onDisplayContent in dendrynexus, and main.scene.dry sets Q.pinnedCardsDescription.
+      var _dendryModifyUI = window.dendryModifyUI;
+      window.dendryModifyUI = function(dendryUI) {
+          var ret = _dendryModifyUI ? _dendryModifyUI(dendryUI) : undefined;
+          ['displayPinnedCards', 'displayHand', 'displayDecks'].forEach(function(fn) {
+              var orig = dendryUI[fn];
+              if (orig) {
+                  dendryUI[fn] = function() {
+                      var r = orig.apply(this, arguments);
+                      window.i18nZh.translateSceneChrome();
+                      return r;
+                  };
+              }
+          });
+          var origGameOver = dendryUI.getGameOverMsg;
+          if (origGameOver) {
+              dendryUI.getGameOverMsg = function() {
+                  return window.i18nZh.active ? window.i18nZh.zh('game_over_msg') : origGameOver.apply(this, arguments);
+              };
+          }
+          var origPop = dendryUI.populateSaveSlots;
+          if (origPop) {
+              dendryUI.populateSaveSlots = function() {
+                  var r = origPop.apply(this, arguments);
+                  if (window.updateSaveButtons) { window.updateSaveButtons(); }
+                  return r;
+              };
+          }
+          return ret;
+      };
+      var _populateOptions = window.populateOptions;
+      window.populateOptions = function() {
+          _populateOptions();
+          if (window.dendryUI.language == "zh-CN") { $('#chinese')[0].checked = true; }
+      };
+      var _attachedAudio = null;
+      function refreshAudioDisplay(song) {
+          var now_playing = document.getElementById('currently_playing');
+          if (!now_playing) { return; }
+          var uiRef = window.dendryUI;
+          var audioEl = uiRef && uiRef.currentAudio;
+          if (audioEl && audioEl !== _attachedAudio) {
+              _attachedAudio = audioEl;
+              audioEl.addEventListener('play', function() { refreshAudioDisplay(); });
+              audioEl.addEventListener('loadedmetadata', function() { refreshAudioDisplay(); });
+          }
+          var raw = song || (audioEl && (audioEl.currentSrc || audioEl.src)) || (uiRef && uiRef.currentAudioURL) || '';
+          now_playing.textContent = window.i18nZh.formatTrack(raw);
+      }
+      window.updateAudio = refreshAudioDisplay;
+      var _showOptions = window.showOptions;
+      window.showOptions = function() {
+          _showOptions();
+          refreshAudioDisplay();
+      };
+      var _dendryModifyUI_audio = window.dendryModifyUI;
+      window.dendryModifyUI = function(dendryUI) {
+          var r = _dendryModifyUI_audio ? _dendryModifyUI_audio(dendryUI) : undefined;
+          if (dendryUI && dendryUI.audio && !dendryUI._i18nAudioWrapped) {
+              var origAudio = dendryUI.audio;
+              dendryUI._i18nAudioWrapped = true;
+              dendryUI.audio = function() {
+                  var res = origAudio.apply(this, arguments);
+                  refreshAudioDisplay();
+                  return res;
+              };
+          }
+          return r;
+      };
+  }());
+  // i18n-zh:end
+
   console.log("Modifying stats: see dendryUI.dendryEngine.state.qualities");
 
   window.increaseFontSize = function() {
@@ -455,6 +579,8 @@
     if (localStorage[game.title + '_language']) {
         if (localStorage[game.title + '_language'] == "de") {
             window.loadGerman();
+        } else if (localStorage[game.title + '_language'] == "zh-CN") { // i18n-zh
+            window.loadChinese();
         }
     }
     if (window.dendryUI.dark_mode) {
@@ -467,7 +593,7 @@
         document.getElementById("stats_sidebar").setAttribute("style", "font-size: " + sidebar_fs + "em;");
     }
     document.getElementById('font_size_value').textContent = window.dendryUI.font_size.toFixed(1) + "em";
-    window.pinnedCardsDescription = "Advisor cards - actions are only usable once per 6 months.";
+    window.pinnedCardsDescription = window.i18nZh.t('pinned_cards_description'); // i18n-zh
   };
 
 }());
